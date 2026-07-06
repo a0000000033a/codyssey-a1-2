@@ -113,7 +113,7 @@ set KAKAO_API_KEY=your_kakao_api_key
 
 ```bash
 python main.py --date "YYYY-MM-DD"
-```
+``` 
 
 ### 실행 예시
 
