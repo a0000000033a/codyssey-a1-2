@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^cd /Users/a0000000033a6810/codyssey-a1-2/travel_recommender && python3 -m py_compile \\*\\.py$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
