@@ -14,13 +14,13 @@ if not OPENAI_API_KEY:
         "OPENAI_API_KEY가 설정되어 있지 않습니다. .env 파일에 OPENAI_API_KEY를 추가하거나 환경변수로 설정해주세요."
     )
 
-openai.api_key = OPENAI_API_KEY
+client = openai.OpenAI(api_key=OPENAI_API_KEY)
 MODEL_NAME = "gpt-3.5-turbo"
 
 
 def _request_openai(prompt: str) -> str:
     """OpenAI API 호출을 수행하고 텍스트 응답을 반환한다."""
-    response = openai.ChatCompletion.create(
+    response = client.chat.completions.create(
         model=MODEL_NAME,
         messages=[{"role": "user", "content": prompt}],
         temperature=0.7,
